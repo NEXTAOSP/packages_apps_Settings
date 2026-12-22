@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The AuroraAOSP Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Bottom navigation tabs -->
+    <string name="aurora_ff_tab_home">概览</string>
+    <string name="aurora_ff_tab_all">全部设置</string>
+    <string name="aurora_ff_tab_aurora">Aurora</string>
+    <string name="aurora_ff_tab_device">设备</string>
+
+    <!-- Header & Search -->
+    <string name="aurora_ff_search_hint">搜索设置</string>
+    <string name="aurora_ff_edit_grid">编辑卡片</string>
+    <string name="aurora_ff_edit_done">完成</string>
+    <string name="aurora_ff_reset_grid">重置</string>
+    <string name="aurora_ff_add_card">添加卡片</string>
+    <string name="aurora_ff_add_card_title">添加快捷设置卡片</string>
+    <string name="aurora_ff_all_cards_added">所有一级设置入口均已添加到主页网格。</string>
+    <string name="aurora_ff_edit_banner">点击尺寸切换大小，使用箭头排序，或点击 × 移除。</string>
+    <string name="aurora_ff_empty_grid_title">暂未固定快捷卡片</string>
+    <string name="aurora_ff_empty_grid_subtitle">点击下方按钮添加常用设置入口，或一键恢复默认布局。</string>
+
+    <!-- Card sizes -->
+    <string name="aurora_ff_size_small">紧凑</string>
+    <string name="aurora_ff_size_wide">宽卡</string>
+    <string name="aurora_ff_size_tall">高卡</string>
+
+    <!-- Hero carousel -->
+    <string name="aurora_ff_hero_aurora_badge">AURORA 引擎</string>
+    <string name="aurora_ff_hero_aurora_title">Prism 主题与个性化</string>
+    <string name="aurora_ff_hero_aurora_subtitle">拓扑主题、PixelMotion 动效、快捷设置工作台与显示光学</string>
+    <string name="aurora_ff_hero_device_badge">当前设备</string>
+    <string name="aurora_ff_hero_device_subtitle">Android %1$s · 电量 %2$d%% · 可用 %3$s</string>
+    <string name="aurora_ff_hero_storage_badge">存储与电源</string>
+    <string name="aurora_ff_hero_storage_title">设备状态一览</string>
+    <string name="aurora_ff_hero_storage_subtitle">已用 %1$s / 共 %2$s · 电量 %3$d%%</string>
+
+    <!-- Section labels -->
+    <string name="aurora_ff_quick_grid_title">快捷入口</string>
+    <string name="aurora_ff_view_all_settings">查看全部设置</string>
+    <string name="aurora_ff_other_settings">通用</string>
+
+    <!-- 6 大设置信息架构域 -->
+    <string name="aurora_domain_connectivity">连接与设备</string>
+    <string name="aurora_domain_appearance">外观与 Prism 个性化</string>
+    <string name="aurora_domain_display_interaction">显示与交互</string>
+    <string name="aurora_domain_apps_notifications">应用与通知</string>
+    <string name="aurora_domain_privacy_env">隐私安全与环境</string>
+    <string name="aurora_domain_system_device">系统与设备</string>
+
+    <!-- 简版控制卡片（主开关 + 预设档位 + 点击进入高级页） -->
+    <string name="aurora_pc_deck_title">快捷控制卡片</string>
+    <string name="aurora_pc_state_off">已关闭</string>
+
+    <string name="aurora_pc_prism_title">Prism 主题</string>
+    <string name="aurora_pc_prism_subtitle">点击进入 Prism Studio 与主题包调节</string>
+    <string name="aurora_pc_prism_preset_md3e">Expressive</string>
+    <string name="aurora_pc_prism_preset_glass">液态玻璃</string>
+    <string name="aurora_pc_prism_preset_metro">Metro 磁贴</string>
+
+    <string name="aurora_pc_glass_title">液态玻璃</string>
+    <string name="aurora_pc_glass_subtitle">控制面板折射与模糊通透度，点击进入高级调节</string>
+    <string name="aurora_pc_glass_preset_soft">柔和</string>
+    <string name="aurora_pc_glass_preset_standard">标准</string>
+    <string name="aurora_pc_glass_preset_clear">通透</string>
+
+    <string name="aurora_pc_qs_title">快捷设置与小组件</string>
+    <string name="aurora_pc_qs_subtitle">%1$s · 模糊 %2$d%% · 点击进入 QS Studio</string>
+    <string name="aurora_pc_qs_preset_stock">原生 A17</string>
+    <string name="aurora_pc_qs_preset_mist">雾面磨砂</string>
+    <string name="aurora_pc_qs_preset_glass">液态玻璃</string>
+    <string name="aurora_pc_qs_preset_ios">iOS 融合</string>
+    <string name="aurora_pc_qs_mode_separate">分离控制中心</string>
+    <string name="aurora_pc_qs_mode_together">合并通知栏</string>
+
+    <string name="aurora_pc_clock_title">灵动时钟</string>
+    <string name="aurora_pc_clock_subtitle">锁屏、息屏与桌面时钟联动风格</string>
+    <string name="aurora_pc_clock_preset_minimal">极简</string>
+    <string name="aurora_pc_clock_preset_dynamic">灵动</string>
+    <string name="aurora_pc_clock_preset_bold">大字</string>
+    <string name="aurora_pc_clock_preset_editorial">杂志衬线</string>
+    <string name="aurora_pc_clock_preset_vertical">双行竖排</string>
+    <string name="aurora_pc_ls_widgets_badge">%1$d 小组件</string>
+    <string name="aurora_pc_ls_edge_light_badge">边缘光效</string>
+    <string name="aurora_pc_ls_signature_badge">「%1$s」</string>
+
+    <string name="aurora_pc_statusbar_title">状态栏风格</string>
+    <string name="aurora_pc_statusbar_subtitle">状态栏高度、布局与系统图标主题</string>
+    <string name="aurora_pc_statusbar_preset_stock">原生</string>
+    <string name="aurora_pc_statusbar_preset_smartisan">锤子风</string>
+    <string name="aurora_pc_statusbar_preset_win10">Win10</string>
+
+    <string name="aurora_keymapper_title">实体键重映射</string>
+    <string name="aurora_keymapper_lab_title">按键触感实验室</string>
+    <string name="aurora_pc_keymapper_title">实体键重映射</string>
+    <string name="aurora_pc_keymapper_subtitle">已启用 %1$d 条规则 · 点击进入宏与触感实验室</string>
+    <string name="aurora_pc_keymapper_preset_bulge">边缘凹陷</string>
+    <string name="aurora_pc_keymapper_preset_prism">液态玻璃</string>
+    <string name="aurora_pc_keymapper_preset_lightbar">呼吸光条</string>
+
+    <string name="aurora_pc_envhide_title">环境隐藏</string>
+    <string name="aurora_pc_envhide_subtitle">按应用 Bionic 隐藏、设备伪装与 Keybox</string>
+    <string name="aurora_pc_envhide_preset_standard">标准</string>
+    <string name="aurora_pc_envhide_preset_strict">强力</string>
+    <string name="aurora_pc_envhide_preset_allowlist">仅白名单</string>
+
+    <string name="aurora_pc_extdisp_title">外接显示器</string>
+    <string name="aurora_pc_extdisp_subtitle">外接输出模式与桌面自由窗口联动</string>
+    <string name="aurora_pc_extdisp_preset_mirror">镜像</string>
+    <string name="aurora_pc_extdisp_preset_extend">扩展</string>
+    <string name="aurora_pc_extdisp_preset_desktop">桌面模式</string>
+
+    <!-- Choreography Lab（Phase 1 & Phase 2 实时编排调试面板） -->
+    <string name="aurora_choreo_lab_title">Choreography Lab 编排实验室</string>
+    <string name="aurora_choreo_lab_subtitle">实时热切预设、弹簧刚度/阻尼、弧线、错峰、慢动作与锚点线框</string>
+    <string name="aurora_choreo_lab_preset_fluid">流体变形</string>
+    <string name="aurora_choreo_lab_preset_crisp">干脆投影</string>
+    <string name="aurora_choreo_lab_preset_breath">液态呼吸</string>
+    <string name="aurora_choreo_lab_preset_off">关闭</string>
+    <string name="aurora_choreo_lab_stiffness">弹簧刚度 Stiffness：%1$d</string>
+    <string name="aurora_choreo_lab_damping">阻尼比 Damping：%1$.2f</string>
+    <string name="aurora_choreo_lab_arc">弧线强度 Arc：%1$.2f</string>
+    <string name="aurora_choreo_lab_delay">错峰基延迟 Base Delay：%1$d ms</string>
+    <string name="aurora_choreo_lab_slowmo">慢动作倍率</string>
+    <string name="aurora_choreo_lab_wireframes">显示源/目标锚点调试线框</string>
+    <string name="aurora_choreo_lab_reset">重置参数</string>
+    <string name="aurora_choreo_lab_test_bridge">测试 Phase 2 跨页投影</string>
+
+    <!-- Aurora Hub -->
+    <string name="aurora_ff_hub_header_title">AuroraAOSP 扩展中心</string>
+    <string name="aurora_ff_hub_header_subtitle">Prism 设计引擎、交互动效与系统增强功能</string>
+    <string name="aurora_ff_hub_aurora_settings_title">Aurora 设置</string>
+    <string name="aurora_ff_hub_aurora_settings_desc">Prism 引擎、PixelMotion、实体按键映射与系统调优</string>
+    <string name="aurora_ff_hub_uwu_ext_title">系统扩展</string>
+    <string name="aurora_ff_hub_uwu_ext_desc">框架增强与进阶自定义选项</string>
+    <string name="aurora_ff_hub_wallpaper_title">壁纸与个性化</string>
+    <string name="aurora_ff_hub_wallpaper_desc">Material You 动态取色、锁屏时钟与图标样式</string>
+    <string name="aurora_ff_hub_display_title">显示与光学</string>
+    <string name="aurora_ff_hub_display_desc">刷新率、色彩配置、亮度与深色主题</string>
+
+    <!-- Device tab -->
+    <string name="aurora_ff_device_os_label">系统版本</string>
+    <string name="aurora_ff_device_android_version">Android %1$s (API %2$d)</string>
+    <string name="aurora_ff_device_build_label">版本号</string>
+    <string name="aurora_ff_device_battery_label">电池状态</string>
+    <string name="aurora_ff_device_battery_charging">%1$d%% · 正在充电</string>
+    <string name="aurora_ff_device_battery_discharging">%1$d%% · %2$.1f°C</string>
+    <string name="aurora_ff_device_storage_label">内部存储</string>
+    <string name="aurora_ff_device_storage_summary">已用 %1$s / 共 %2$s (%3$d%%)</string>
+    <string name="aurora_ff_device_open_about">关于手机</string>
+    <string name="aurora_ff_device_open_system">系统与更新</string>
+    <string name="aurora_ff_device_open_battery">电池设置</string>
+    <string name="aurora_ff_device_open_storage">存储管理</string>
+</resources>

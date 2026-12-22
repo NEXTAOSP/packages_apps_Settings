@@ -296,6 +296,10 @@ public class SettingsHomepageActivity extends FragmentActivity implements
             return fragment;
         }, R.id.main_content);
 
+        if (!mIsTwoPane) {
+            PrismTopLevelHomepageHost.attach(this, () -> mMainFragment);
+        }
+
         // Launch the intent of the embedded deep link
         if (isEmbeddedDeepLink) {
             launchDeepLinkIntentToRight();

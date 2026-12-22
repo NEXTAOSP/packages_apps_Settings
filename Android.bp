@@ -72,6 +72,10 @@ android_library {
     static_libs: [
         // External dependencies
         "androidx.compose.runtime_runtime-livedata",
+        "androidx.compose.runtime_runtime",
+        "androidx.compose.ui_ui",
+        "aurora_prism_core",
+        "aurora_prism_runtime",
         "androidx.lifecycle_lifecycle-livedata-ktx",
         "androidx.navigation_navigation-fragment-ktx",
         "androidx.slice_slice-builders",
