@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The AuroraAOSP Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Bottom navigation tabs -->
+    <string name="aurora_ff_tab_home">Home</string>
+    <string name="aurora_ff_tab_all">All settings</string>
+    <string name="aurora_ff_tab_aurora">Aurora</string>
+    <string name="aurora_ff_tab_device">Device</string>
+
+    <!-- Header & Search -->
+    <string name="aurora_ff_search_hint">Search settings</string>
+    <string name="aurora_ff_edit_grid">Customize grid</string>
+    <string name="aurora_ff_edit_done">Done</string>
+    <string name="aurora_ff_reset_grid">Reset</string>
+    <string name="aurora_ff_add_card">Add shortcut</string>
+    <string name="aurora_ff_add_card_title">Add shortcut card</string>
+    <string name="aurora_ff_all_cards_added">All top-level shortcuts are already on your grid.</string>
+    <string name="aurora_ff_edit_banner">Tap size to resize, arrows to reorder, or × to remove.</string>
+    <string name="aurora_ff_empty_grid_title">No quick shortcuts pinned</string>
+    <string name="aurora_ff_empty_grid_subtitle">Add shortcuts or reset to the default grid.</string>
+
+    <!-- Card sizes -->
+    <string name="aurora_ff_size_small">Compact</string>
+    <string name="aurora_ff_size_wide">Wide</string>
+    <string name="aurora_ff_size_tall">Tall</string>
+
+    <!-- Hero carousel -->
+    <string name="aurora_ff_hero_aurora_badge">AURORA ENGINE</string>
+    <string name="aurora_ff_hero_aurora_title">Prism &amp; Personalization</string>
+    <string name="aurora_ff_hero_aurora_subtitle">Themes, motion, QS studio, and system optics</string>
+    <string name="aurora_ff_hero_device_badge">THIS DEVICE</string>
+    <string name="aurora_ff_hero_device_subtitle">Android %1$s · %2$d%% battery · %3$s free</string>
+    <string name="aurora_ff_hero_storage_badge">STORAGE &amp; POWER</string>
+    <string name="aurora_ff_hero_storage_title">System Health</string>
+    <string name="aurora_ff_hero_storage_subtitle">%1$s used of %2$s · Battery %3$d%%</string>
+
+    <!-- Section labels -->
+    <string name="aurora_ff_quick_grid_title">Quick access</string>
+    <string name="aurora_ff_view_all_settings">Browse all settings</string>
+    <string name="aurora_ff_other_settings">General</string>
+
+    <!-- 6 Settings Information Architecture Domains -->
+    <string name="aurora_domain_connectivity">Connectivity &amp; Devices</string>
+    <string name="aurora_domain_appearance">Appearance &amp; Prism</string>
+    <string name="aurora_domain_display_interaction">Display &amp; Interaction</string>
+    <string name="aurora_domain_apps_notifications">Apps &amp; Notifications</string>
+    <string name="aurora_domain_privacy_env">Privacy, Security &amp; Environment</string>
+    <string name="aurora_domain_system_device">System &amp; Device</string>
+
+    <!-- Progressive Control Cards (Outer simple layer + tap for advanced) -->
+    <string name="aurora_pc_deck_title">Quick Controls</string>
+    <string name="aurora_pc_state_off">Off</string>
+
+    <string name="aurora_pc_prism_title">Prism Theme</string>
+    <string name="aurora_pc_prism_subtitle">Tap to open Prism Studio &amp; theme packs</string>
+    <string name="aurora_pc_prism_preset_md3e">Expressive</string>
+    <string name="aurora_pc_prism_preset_glass">Liquid Glass</string>
+    <string name="aurora_pc_prism_preset_metro">Metro</string>
+
+    <string name="aurora_pc_glass_title">Liquid Glass</string>
+    <string name="aurora_pc_glass_subtitle">Refraction &amp; blur intensity across panels</string>
+    <string name="aurora_pc_glass_preset_soft">Soft</string>
+    <string name="aurora_pc_glass_preset_standard">Standard</string>
+    <string name="aurora_pc_glass_preset_clear">Clear</string>
+
+    <string name="aurora_pc_qs_title">Quick Settings &amp; Widgets</string>
+    <string name="aurora_pc_qs_subtitle">%1$s · Blur %2$d%% · Tap to open QS Studio</string>
+    <string name="aurora_pc_qs_preset_stock">Stock A17</string>
+    <string name="aurora_pc_qs_preset_mist">Mist Frosted</string>
+    <string name="aurora_pc_qs_preset_glass">Liquid Glass</string>
+    <string name="aurora_pc_qs_preset_ios">iOS Fusion</string>
+    <string name="aurora_pc_qs_mode_separate">Split panel</string>
+    <string name="aurora_pc_qs_mode_together">Unified panel</string>
+
+    <string name="aurora_pc_clock_title">Dynamic Clock</string>
+    <string name="aurora_pc_clock_subtitle">Lockscreen, AOD &amp; launcher clock style</string>
+    <string name="aurora_pc_clock_preset_minimal">Minimal</string>
+    <string name="aurora_pc_clock_preset_dynamic">Dynamic</string>
+    <string name="aurora_pc_clock_preset_bold">Bold</string>
+    <string name="aurora_pc_clock_preset_editorial">Editorial</string>
+    <string name="aurora_pc_clock_preset_vertical">Vertical</string>
+    <string name="aurora_pc_ls_widgets_badge">%1$d widgets</string>
+    <string name="aurora_pc_ls_edge_light_badge">Edge light</string>
+    <string name="aurora_pc_ls_signature_badge">“%1$s”</string>
+
+    <string name="aurora_pc_statusbar_title">Status Bar Style</string>
+    <string name="aurora_pc_statusbar_subtitle">Height, layout &amp; system icon theme</string>
+    <string name="aurora_pc_statusbar_preset_stock">Stock</string>
+    <string name="aurora_pc_statusbar_preset_smartisan">Smartisan</string>
+    <string name="aurora_pc_statusbar_preset_win10">Win10</string>
+
+    <string name="aurora_keymapper_title">Hardware Key Mapping</string>
+    <string name="aurora_keymapper_lab_title">Key Feedback Lab</string>
+    <string name="aurora_pc_keymapper_title">Hardware Key Mapping</string>
+    <string name="aurora_pc_keymapper_subtitle">%1$d active rules · Tap for macros &amp; haptics lab</string>
+    <string name="aurora_pc_keymapper_preset_bulge">Edge Bulge</string>
+    <string name="aurora_pc_keymapper_preset_prism">Prism Glass</string>
+    <string name="aurora_pc_keymapper_preset_lightbar">Light Bar</string>
+
+    <string name="aurora_pc_envhide_title">Environment Hide</string>
+    <string name="aurora_pc_envhide_subtitle">Per-app Bionic hide, spoofing &amp; Keybox</string>
+    <string name="aurora_pc_envhide_preset_standard">Standard</string>
+    <string name="aurora_pc_envhide_preset_strict">Strict</string>
+    <string name="aurora_pc_envhide_preset_allowlist">Allowlist</string>
+
+    <string name="aurora_pc_extdisp_title">External Display</string>
+    <string name="aurora_pc_extdisp_subtitle">Output mode &amp; desktop windowing</string>
+    <string name="aurora_pc_extdisp_preset_mirror">Mirror</string>
+    <string name="aurora_pc_extdisp_preset_extend">Extend</string>
+    <string name="aurora_pc_extdisp_preset_desktop">Desktop</string>
+
+    <!-- Choreography Lab (Phase 1 & Phase 2 runtime debug overrides) -->
+    <string name="aurora_choreo_lab_title">Choreography Lab</string>
+    <string name="aurora_choreo_lab_subtitle">Live Phase 1 &amp; 2 spring, arc, stagger, slow-mo &amp; wireframe tuning</string>
+    <string name="aurora_choreo_lab_preset_fluid">Fluid Morph</string>
+    <string name="aurora_choreo_lab_preset_crisp">Crisp Projection</string>
+    <string name="aurora_choreo_lab_preset_breath">Liquid Breath</string>
+    <string name="aurora_choreo_lab_preset_off">Off</string>
+    <string name="aurora_choreo_lab_stiffness">Spring Stiffness: %1$d</string>
+    <string name="aurora_choreo_lab_damping">Damping Ratio: %1$.2f</string>
+    <string name="aurora_choreo_lab_arc">Arc Intensity: %1$.2f</string>
+    <string name="aurora_choreo_lab_delay">Base Delay: %1$d ms</string>
+    <string name="aurora_choreo_lab_slowmo">Slow-motion</string>
+    <string name="aurora_choreo_lab_wireframes">Show source/target anchor wireframes</string>
+    <string name="aurora_choreo_lab_reset">Reset Lab</string>
+    <string name="aurora_choreo_lab_test_bridge">Test Phase 2 Bridge</string>
+
+    <!-- Aurora Hub -->
+    <string name="aurora_ff_hub_header_title">AuroraAOSP Suite</string>
+    <string name="aurora_ff_hub_header_subtitle">Prism design engine, motion, and platform extensions</string>
+    <string name="aurora_ff_hub_aurora_settings_title">Aurora Settings</string>
+    <string name="aurora_ff_hub_aurora_settings_desc">Prism engine, PixelMotion, key mapper &amp; tweaks</string>
+    <string name="aurora_ff_hub_uwu_ext_title">System Extensions</string>
+    <string name="aurora_ff_hub_uwu_ext_desc">Advanced framework and platform controls</string>
+    <string name="aurora_ff_hub_wallpaper_title">Wallpaper &amp; Style</string>
+    <string name="aurora_ff_hub_wallpaper_desc">Dynamic Material You colors, clock &amp; icons</string>
+    <string name="aurora_ff_hub_display_title">Display &amp; Optics</string>
+    <string name="aurora_ff_hub_display_desc">Refresh rate, color profile, brightness &amp; theme</string>
+
+    <!-- Device tab -->
+    <string name="aurora_ff_device_os_label">System</string>
+    <string name="aurora_ff_device_android_version">Android %1$s (API %2$d)</string>
+    <string name="aurora_ff_device_build_label">Build</string>
+    <string name="aurora_ff_device_battery_label">Battery</string>
+    <string name="aurora_ff_device_battery_charging">%1$d%% · Charging</string>
+    <string name="aurora_ff_device_battery_discharging">%1$d%% · %2$.1f°C</string>
+    <string name="aurora_ff_device_storage_label">Internal storage</string>
+    <string name="aurora_ff_device_storage_summary">%1$s used of %2$s (%3$d%%)</string>
+    <string name="aurora_ff_device_open_about">About phone</string>
+    <string name="aurora_ff_device_open_system">System &amp; updates</string>
+    <string name="aurora_ff_device_open_battery">Battery settings</string>
+    <string name="aurora_ff_device_open_storage">Storage manager</string>
+</resources>
