@@ -16,7 +16,12 @@
 
 package com.android.settings;
 
+import android.os.Bundle;
 import android.util.Log;
+
+import com.android.settings.homepage.PrismPreferenceScreenBridge;
+
+import org.prismengine.core.choreography.PrismActivityBridgeHandle;
 
 /**
  * Stub class for showing sub-settings; we can't use the main Settings class
@@ -24,8 +29,28 @@ import android.util.Log;
  */
 public class SubSettings extends SettingsActivity {
 
+    private PrismActivityBridgeHandle mPrismBridgeHandle;
+
+    @Override
+    protected void onCreate(Bundle savedState) {
+        super.onCreate(savedState);
+        mPrismBridgeHandle = PrismPreferenceScreenBridge.attachSubPagePrismChromeAndBridge(this);
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (mPrismBridgeHandle != null) {
+            mPrismBridgeHandle.detach();
+            mPrismBridgeHandle = null;
+        }
+        super.onDestroy();
+    }
+
     @Override
     public boolean onNavigateUp() {
+        if (mPrismBridgeHandle != null && mPrismBridgeHandle.finishWithReturnTransition()) {
+            return true;
+        }
         finish();
         return true;
     }

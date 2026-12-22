@@ -21,6 +21,7 @@ import android.content.Intent
 import android.os.Bundle
 import android.util.Log
 import androidx.annotation.VisibleForTesting
+import com.android.settings.homepage.PrismPreferenceScreenBridge
 import com.android.settings.spa.app.appinfo.AppInfoSettingsProvider
 import com.android.settingslib.core.lifecycle.HideNonSystemOverlayMixin
 import com.android.settingslib.spa.framework.BrowseActivity
@@ -28,14 +29,24 @@ import com.android.settingslib.spa.framework.common.SettingsPage
 import com.android.settingslib.spa.framework.util.SESSION_BROWSE
 import com.android.settingslib.spa.framework.util.appendSpaParams
 import com.google.android.setupcompat.util.WizardManagerHelper
+import org.prismengine.core.choreography.PrismActivityBridgeHandle
 
 class SpaActivity : BrowseActivity() {
+    private var prismBridgeHandle: PrismActivityBridgeHandle? = null
+
     override fun isPageEnabled(page: SettingsPage) =
         super.isPageEnabled(page) && !isSuwAndPageBlocked(page.sppName)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         lifecycle.addObserver(HideNonSystemOverlayMixin(this))
+        prismBridgeHandle = PrismPreferenceScreenBridge.attachSubPagePrismChromeAndBridge(this)
+    }
+
+    override fun onDestroy() {
+        prismBridgeHandle?.detach()
+        prismBridgeHandle = null
+        super.onDestroy()
     }
 
     companion object {
